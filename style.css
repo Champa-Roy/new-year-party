@@ -1,0 +1,20 @@
+.banner-sub-title{
+    text-align: center;
+    font-size: 32px;
+    color: white;
+}
+.banner-main-title{
+    font-size: 72px;
+    text-align: center;
+    color: white;
+}
+.banner{
+    background-image: url('./images/banner\ image.png');
+    width: 1320px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
